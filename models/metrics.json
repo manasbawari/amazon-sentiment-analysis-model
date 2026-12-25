@@ -1,0 +1,21 @@
+{
+  "best_model": "LogisticRegression_Balanced",
+  "best_macro_f1": 0.7133,
+  "models": {
+    "LogisticRegression_Balanced": {
+      "accuracy": 0.855,
+      "macro_f1": 0.7133,
+      "train_seconds": 80.29
+    },
+    "LogisticRegression": {
+      "accuracy": 0.8957,
+      "macro_f1": 0.7071,
+      "train_seconds": 91.73
+    },
+    "MultinomialNB": {
+      "accuracy": 0.8669,
+      "macro_f1": 0.6275,
+      "train_seconds": 108.27
+    }
+  }
+}
